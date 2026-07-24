@@ -228,7 +228,10 @@ export default function Site1031() {
       {/* NAV */}
       <header style={{position:"fixed",top:0,left:0,right:0,zIndex:100,background:scrolled?"rgba(255,255,255,.97)":"transparent",borderBottom:scrolled?"1px solid #eee":"none",boxShadow:scrolled?"0 2px 20px rgba(0,0,0,.06)":"none",transition:"all .3s"}}>
         <div style={{maxWidth:1100,margin:"0 auto",display:"flex",alignItems:"center",justifyContent:"space-between",padding:"0 32px",height:64}}>
-          <div style={{fontWeight:900,fontSize:17,color:scrolled?dark:"#fff",cursor:"pointer",transition:"color .3s"}} onClick={()=>window.scrollTo({top:0,behavior:"smooth"})}>10.31</div>
+          <div onClick={()=>window.scrollTo({top:0,behavior:"smooth"})} style={{cursor:"pointer",display:"flex",flexDirection:"column",lineHeight:1}}>
+            <span style={{fontFamily:"'Georgia',serif",fontSize:22,fontWeight:900,letterSpacing:"-.02em",color:scrolled?dark:"#fff",transition:"color .3s"}}>10.31</span>
+            <span style={{fontSize:8,letterSpacing:".25em",color:accent,textTransform:"uppercase",marginTop:2}}>personal gym</span>
+          </div>
           <div style={{display:"flex",alignItems:"center",gap:4,flexWrap:"wrap"}}>
             {t.nav.map((n,i)=>(
               <button key={i} className="nav-link" style={{color:scrolled?"#333":"rgba(255,255,255,.85)"}} onClick={()=>scrollTo(sections[i])}>{n}</button>
@@ -478,8 +481,8 @@ export default function Site1031() {
       <footer style={{background:dark,padding:"48px 32px"}}>
         <div style={{maxWidth:1100,margin:"0 auto",display:"flex",justifyContent:"space-between",alignItems:"center",flexWrap:"wrap",gap:24}}>
           <div>
-            <div style={{fontWeight:900,fontSize:20,color:"#fff",letterSpacing:".05em",marginBottom:6}}>10.31</div>
-            <div style={{color:"rgba(255,255,255,.35)",fontSize:12}}>合同会社</div>
+            <div style={{fontFamily:"'Georgia',serif",fontWeight:900,fontSize:22,color:"#fff",letterSpacing:"-.02em",marginBottom:2}}>10.31</div>
+            <div style={{fontSize:8,letterSpacing:".25em",color:accent,textTransform:"uppercase"}}>personal gym</div>
           </div>
           <div style={{color:"rgba(255,255,255,.35)",fontSize:12}}>{t.footer_copy||"© 2026 10.31 合同会社 All rights reserved."}</div>
         </div>
