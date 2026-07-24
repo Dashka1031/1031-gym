@@ -55,7 +55,7 @@ const T = {
     access_label: "アクセス",
     access_h2: "店舗情報",
     access_info: [
-      { label: "所在地", value: "神戸市中央区多聞通4丁目1番11号 岡田ビル2F" },
+      { label: "所在地", value: "神戸市中央区多聞通4丁目1番11号 岡田ビル4F" },
       { label: "アクセス", value: "JR神戸駅 徒歩4分 ／ 高速神戸駅（阪神・阪急）徒歩3分" },
       { label: "営業時間", value: "7:00 〜 22:00（予約制）" },
       { label: "定休日", value: "不定休" },
@@ -66,7 +66,7 @@ const T = {
       { label: "会社名", value: "10.31 合同会社" },
       { label: "設立", value: "2026年2月24日" },
       { label: "代表社員", value: "BATTUR DASHNYAM" },
-      { label: "所在地", value: "神戸市中央区多聞通4丁目1番11号 岡田ビル2F" },
+      { label: "所在地", value: "神戸市中央区多聞通4丁目1番11号 岡田ビル4F" },
       { label: "事業内容", value: "パーソナルトレーニングジムの運営" },
     ],
     contact_label: "お問い合わせ",
@@ -131,7 +131,7 @@ const T = {
     access_label: "Access",
     access_h2: "Studio Info",
     access_info: [
-      { label: "Address", value: "Okada Bldg. 2F, 4-1-11 Tamoncho, Chuo-ku, Kobe" },
+      { label: "Address", value: "Okada Bldg. 4F, 4-1-11 Tamoncho, Chuo-ku, Kobe" },
       { label: "Access", value: "4 min walk from JR Kobe Station / 3 min from Kosoku Kobe Station" },
       { label: "Hours", value: "7:00 – 22:00 (by appointment)" },
       { label: "Closed", value: "Irregular" },
@@ -142,7 +142,7 @@ const T = {
       { label: "Company", value: "10.31 LLC (合同会社)" },
       { label: "Founded", value: "February 24, 2026" },
       { label: "Representative", value: "BATTUR DASHNYAM" },
-      { label: "Address", value: "Okada Bldg. 2F, 4-1-11 Tamoncho, Chuo-ku, Kobe" },
+      { label: "Address", value: "Okada Bldg. 4F, 4-1-11 Tamoncho, Chuo-ku, Kobe" },
       { label: "Business", value: "Personal training gym operations" },
     ],
     contact_label: "Contact",
@@ -400,12 +400,20 @@ export default function Site1031() {
               ))}
             </div>
           </div>
-          <div style={{background:`linear-gradient(135deg,${dark},${mid})`,aspectRatio:"1",display:"flex",alignItems:"center",justifyContent:"center",color:"rgba(255,255,255,.3)",fontSize:15,flexDirection:"column",gap:12}}>
-            <div style={{fontSize:32}}>📍</div>
-            <div style={{textAlign:"center",lineHeight:1.8,fontSize:13}}>
-              {lang==="ja"?"神戸市中央区多聞通4丁目\n岡田ビル2F":"Кобе хот, Чуо-ку\nОкада билдинг 2 давхар"}
-            </div>
-            <div style={{fontSize:11,color:accent,marginTop:8,letterSpacing:".15em"}}>GOOGLE MAP</div>
+          <div style={{width:"100%"}}>
+            <iframe
+              src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3281.5!2d135.1722639!3d34.6802257!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x6000810e4c42acb0%3A0x482017466c4c4f4a!2z10.31%20personal%20trainer!5e0!3m2!1sja!2sjp!4v1234567890"
+              width="100%"
+              height="360"
+              style={{border:0,display:"block"}}
+              allowFullScreen=""
+              loading="lazy"
+              referrerPolicy="no-referrer-when-downgrade"
+            />
+            <a href="https://maps.app.goo.gl/NpuCCA4LAPfaCGuD8" target="_blank" rel="noopener noreferrer"
+              style={{display:"block",textAlign:"center",marginTop:12,color:accent,fontSize:13,letterSpacing:".1em",textDecoration:"none",fontWeight:700}}>
+              📍 {lang==="ja"?"Google Mapsで開く":"Open in Google Maps"}
+            </a>
           </div>
         </div>
       </section>
