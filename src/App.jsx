@@ -1,5 +1,5 @@
 import { useState, useEffect } from "react";
-const trainerImg = "/trainer.jpg";
+const trainerImg = "/trainer.png";
 const lineQr = "/line-qr.png";
 const tiktokQr = "/tiktok-qr.png";
 const instagramQr = "/instagram-qr.png";
@@ -248,7 +248,7 @@ export default function Site1031() {
           .split{grid-template-columns:1fr!important;}
           .two{grid-template-columns:1fr!important;gap:48px!important;}
           .qrs{grid-template-columns:1fr!important;}
-          .photo{aspect-ratio:4/3!important;}
+          .photo{min-height:520px!important;}
         }
       `}</style>
 
@@ -319,8 +319,8 @@ export default function Site1031() {
 
         {/* TRAINER */}
         <section id="trainer" className="split" style={{ display: "grid", gridTemplateColumns: "1fr 1fr", background: "#fff" }}>
-          <div className="photo" style={{ background: "#eee", aspectRatio: "1/1.1", overflow: "hidden" }}>
-            <img src={trainerImg} alt="BATTUR DASHNYAM" style={{ width: "100%", height: "100%", objectFit: "cover", objectPosition: "top", display: "block" }} />
+          <div className="photo" style={{ background: peach, minHeight: 640, overflow: "hidden", display: "flex", alignItems: "flex-end", justifyContent: "center", padding: "40px 0 0" }}>
+            <img src={trainerImg} alt="BATTUR DASHNYAM" style={{ height: 600, maxWidth: "90%", objectFit: "contain", display: "block" }} />
           </div>
           <div style={{ background: cream, padding: "8vw 6vw", display: "flex", flexDirection: "column", justifyContent: "center" }}>
             <div style={{ fontSize: 11, letterSpacing: ".45em", marginBottom: 28 }}>{t.trainer_label.toUpperCase()}</div>
