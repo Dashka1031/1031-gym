@@ -19,7 +19,7 @@ const T = {
       { num: "神戸", label: "駅から徒歩4分" },
     ],
     about_label: "私たちについて",
-    about_h2: "10.31 合同会社とは",
+    about_h2: "Dashkaとは",
     about_p1: "私は医学的知識を持ち、フィットネスの世界で10年間研鑽を積んできました。身体の仕組みを深く理解した上で、お客様一人ひとりに最適なトレーニングと栄養指導を提供します。",
     about_p2: "科学と経験に裏打ちされた指導で、あなたの身体と人生を本物から変えていきます。",
     trainer_label: "トレーナー",
@@ -95,7 +95,7 @@ const T = {
       { num: "Kobe", label: "4 min from Station" },
     ],
     about_label: "About Us",
-    about_h2: "About 10.31 LLC",
+    about_h2: "About Dashka",
     about_p1: "With a background in medical science and 10 years of fitness experience, I provide training and nutrition guidance grounded in a deep understanding of the human body.",
     about_p2: "Through science-backed coaching, I help you achieve real, lasting transformation in both your body and your life.",
     trainer_label: "Trainer",
@@ -181,7 +181,7 @@ function LineArt() {
         <circle cx="160" cy="250" r="95" />
         <circle cx="160" cy="250" r="78" strokeDasharray="2 5" />
         <path d="M110 215 C130 190 190 190 210 215" />
-        <text x="160" y="262" textAnchor="middle" style={{ fontFamily: "Georgia,serif", fontSize: 30, fill: ink, stroke: "none", letterSpacing: 1 }}>10.31</text>
+        <text x="160" y="262" textAnchor="middle" style={{ fontFamily: "Georgia,serif", fontSize: 30, fill: ink, stroke: "none", letterSpacing: 1 }}>Dashka</text>
         <path d="M60 440 C60 380 70 340 90 310" />
         <path d="M90 310 C70 305 58 290 60 270 C80 272 92 290 90 310Z" />
         <path d="M76 360 C98 355 110 340 108 322 C88 326 76 342 76 360Z" />
@@ -255,7 +255,7 @@ export default function Site1031() {
       {/* SIDE BAR */}
       <aside className="side">
         <button className="burger" aria-label="menu" onClick={() => setMenu(!menu)}><i /><i /><i /></button>
-        <div className="vlogo" onClick={() => window.scrollTo({ top: 0, behavior: "smooth" })}>10.31.</div>
+        <div className="vlogo" onClick={() => window.scrollTo({ top: 0, behavior: "smooth" })}>Dashka</div>
         <a className="soc" href="https://www.instagram.com/" target="_blank" rel="noopener noreferrer">INSTAGRAM</a>
       </aside>
       <button className="lang" onClick={() => setLang(l => (l === "ja" ? "en" : "ja"))}>{t.lang_toggle}</button>
@@ -429,7 +429,7 @@ export default function Site1031() {
 
         {/* FOOTER */}
         <footer style={{ background: "#fff", padding: "40px 6vw", textAlign: "center", fontSize: 11, letterSpacing: ".15em", color: "#777" }}>
-          <div className="heavy" style={{ fontSize: 18, color: ink, marginBottom: 8 }}>10.31.</div>
+          <div className="heavy" style={{ fontSize: 18, color: ink, marginBottom: 8 }}>Dashka</div>
           © 2026 10.31 合同会社
         </footer>
       </div>
