@@ -8,8 +8,7 @@ const T = {
   ja: {
     hero_sub: "自宅で受けられる、マンツーマンのパーソナルトレーニング",
     hero_h1: "オンライン\nレッスン",
-    hero_cta: "LINEで無料相談する",
-    hero_note: "初回カウンセリング無料",
+    hero_cta: "Join",
     about_label: "ONLINE LESSON",
     about_h2: "どこにいても、プロの指導を。",
     about_p: "ジムに通う時間がなくても大丈夫。ビデオ通話で、あなたの目標と体力に合わせたトレーニングを一対一で指導します。",
@@ -22,12 +21,12 @@ const T = {
     flow_label: "HOW IT WORKS",
     flow_h2: "ご利用の流れ",
     flows: [
-      { title: "LINEで申し込み", desc: "下のQRコードまたはお電話でご連絡ください。" },
+      { title: "LINEで申し込み", desc: "下のQRコードからご連絡ください。" },
       { title: "無料カウンセリング", desc: "目標やお悩みをお聞きし、内容・料金をご説明します。" },
       { title: "レッスン開始", desc: "日程を決めて、ビデオ通話でレッスンをスタートします。" },
     ],
     price_h2: "料金について",
-    price_p: "料金・お支払い方法は、LINEまたはお電話でご案内します。まずはお気軽にご相談ください。",
+    price_p: "料金・お支払い方法は、LINEでご案内します。まずはお気軽にご相談ください。",
     contact_h2: "お申し込み・ご相談",
     contact_p: "初回カウンセリングは無料です。",
     lang_toggle: "English",
@@ -35,8 +34,7 @@ const T = {
   en: {
     hero_sub: "One-on-one personal training, from the comfort of your home",
     hero_h1: "Online\nLessons",
-    hero_cta: "Free Consultation on LINE",
-    hero_note: "First consultation is free",
+    hero_cta: "Join",
     about_label: "ONLINE LESSON",
     about_h2: "Expert coaching, wherever you are.",
     about_p: "No time to get to a gym? No problem. Train one-on-one over video call, with a program built around your goals and fitness level.",
@@ -49,12 +47,12 @@ const T = {
     flow_label: "HOW IT WORKS",
     flow_h2: "Getting Started",
     flows: [
-      { title: "Contact us on LINE", desc: "Scan the QR code below or give us a call." },
+      { title: "Contact us on LINE", desc: "Scan the QR code below to get in touch." },
       { title: "Free consultation", desc: "We hear your goals and explain the content and pricing." },
       { title: "Start your lessons", desc: "Pick a schedule and begin training over video call." },
     ],
     price_h2: "Pricing",
-    price_p: "We'll go over pricing and payment by LINE or phone. Feel free to ask anything.",
+    price_p: "We'll go over pricing and payment on LINE. Feel free to ask anything.",
     contact_h2: "Sign Up / Contact",
     contact_p: "Your first consultation is free.",
     lang_toggle: "日本語",
@@ -117,7 +115,6 @@ export default function Site() {
             <h1 className="heavy" style={{ fontSize: "clamp(34px,6vw,72px)", lineHeight: 1.15, whiteSpace: "pre-line", marginBottom: 20 }}>{t.hero_h1}</h1>
             <p style={{ fontSize: 14, fontWeight: 500, maxWidth: 440, marginBottom: 28, lineHeight: 1.9 }}>{t.hero_sub}</p>
             <button className="btn" onClick={() => scrollTo("contact")}>{t.hero_cta}</button>
-            <div style={{ fontSize: 12, letterSpacing: ".1em", marginTop: 14, color: "#555" }}>{t.hero_note}</div>
           </div>
           <div className="hero-photo" style={{ height: 560, display: "flex", alignItems: "flex-end", justifyContent: "center" }}>
             <img src={trainerImg} alt="Dashka" style={{ height: "100%", maxWidth: "100%", objectFit: "contain", display: "block" }} />
@@ -175,8 +172,6 @@ export default function Site() {
             <div className="field-card"><div style={{ fontSize: 11, letterSpacing: ".25em", marginBottom: 10 }}>INSTAGRAM</div><img src={instagramQr} alt="Instagram QR" /></div>
             <div className="field-card"><div style={{ fontSize: 11, letterSpacing: ".25em", marginBottom: 10 }}>TIKTOK</div><img src={tiktokQr} alt="TikTok QR" /></div>
           </div>
-
-          <a href="tel:09087389899" className="heavy" style={{ color: ink, textDecoration: "none", fontSize: 20, letterSpacing: ".1em" }}>090-8738-9899</a>
         </div>
       </section>
 
